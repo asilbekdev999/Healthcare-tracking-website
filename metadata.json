@@ -1,0 +1,8 @@
+{
+  "name": "Darmon AI",
+  "description": "Your personal AI medical assistant for medication tracking, symptom checking, and document analysis.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera"
+  ]
+}
